@@ -28,7 +28,7 @@ Those practices being transversal everyone must be aware of them, it's a part of
 
 More than a simple bot, [bot-anik](https://github.com/bot-anik) has its own GitHub account and embodies the DevOps culture. It acts, in every automation as the person executing the tasks (e.g. publishing artifacts, pushing tags, etc...).
 
-[[https://github.com/okp4/wiki/blob/main/assets/anik.png|alt=anik]]
+![bot-anik](https://avatars.githubusercontent.com/u/98603954?v=4)
 
 Every integration linked to either developments or operations shall be represented by her.
 
