@@ -3,7 +3,6 @@ This document provides design details on how CI/CD is implemented @okp4, but it 
 ## Table of Contents
 
 - [Introduction](#introduction)
-- [Overview](#overview)
 - [Bot-Anik](#bot-anik)
 - [CI Flows](#ci-flows)
   * [Lint](#lint)
@@ -11,8 +10,6 @@ This document provides design details on how CI/CD is implemented @okp4, but it 
   * [Build](#build)
   * [Publish](#publish)
   * [Release](#release)
-- [GitOps](#gitops)
-- [Staging application updates](#staging-application-updates)
 
 ## Introduction
 
@@ -26,10 +23,6 @@ Before entering in the details it is important to define what purpose is served 
 Those automations are crucial in a Cloud environment to ensure control and security on what is produced and how it is delivered, by automating sensible tasks we reduce the risks of human error and increase the delivery frequency.
 
 Those practices being transversal everyone must be aware of them, it's a part of the DevOps culture that everyone shall contribute to.
-
-## Overview
-
-[[https://github.com/okp4/wiki/blob/main/assets/cicd-overview.png|alt=overview]]
 
 ## Bot-Anik
 
@@ -259,16 +252,3 @@ jobs:
           GIT_COMMITTER_NAME: ${{ secrets.OKP4_BOT_GIT_COMMITTER_NAME }}
           GIT_COMMITTER_EMAIL: ${{ secrets.OKP4_BOT_GIT_COMMITTER_EMAIL }}
 ```
-
-## GitOps
-
-Talking about Continuous Delivery, GitOps is a set of practices for handling infrastructure and application configurations based on git, which is thus considered as the only source of truth regarding the system state.
-
-To make the link between git repositories and their deployments we use [Argo CD](https://argo-cd.readthedocs.io/en/stable/).
-
-Here is the details on the flows currently applicable on the [platform-cloud](https://github.com/okp4/platform-cloud) project:
-[[https://github.com/okp4/wiki/blob/main/assets/cicd-gitops.png|alt=gitops]]
-
-## Staging application updates
-
-On a staging environment, internal running applications reflect their current development state which can differ from the production environment. When changes on an application's codebase occur in its `main` branch, the staging environment shall thus be updated with the latest corresponding docker image: It is currently achieved with a GitHub Webhook triggering the needed update.
