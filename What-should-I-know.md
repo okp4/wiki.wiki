@@ -22,6 +22,6 @@ No "Quick and Dirty" implementations but adopt "Clean and Solid" implementations
 
 ## 𝟱. Rely on CI/CD
 
-"Never send a human to do a machine's job." ~Agent Smith.
+"Never send a human to do a machine's job." ~Agent Smith (The Matrix).
 
 [CI/CD](https://github.com/okp4/wiki/wiki/CI-CD) is here to serve you.
