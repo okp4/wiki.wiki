@@ -24,7 +24,12 @@ The `main` branch is the *default one*, containing both latest developments and 
 
 ### Development Process
 
-Each new developments shall refer to an issue in the [product repository](https://github.com/okp4/product).
+Each new development should be referred to a ticket in the repository, or discussed in the dedicated space.
+
+For instance:
+- The PR [okp4/ui - file input](https://github.com/okp4/ui/pull/308) has been specified in [okp4/ui#300](https://github.com/okp4/ui/issues/300).
+- The PR [okp4/ui - progress bar](https://github.com/okp4/ui/pull/344) has been discussed in [okp4/ui#341](https://github.com/okp4/ui/discussions/341).
+
 
 #### 🌱 Create a new branch
 
