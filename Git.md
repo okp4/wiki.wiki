@@ -10,7 +10,9 @@ When using Version Control like [Git](https://git-scm.com/) in a team, it's cruc
 
 The chosen workflow is [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow) which is lightweight and fit well with the gitops paradigm.
 
-[[https://github.com/okp4/wiki/blob/main/assets/feature-branch.png|alt=feature-branch]]
+<p align="center">
+  <img src="https://github.com/okp4/wiki/blob/main/assets/feature-branch.png" alt="feature-branch"/>
+</p>
 
 ### `main` Branch
 
