@@ -75,3 +75,12 @@ To check:
   - Require conversation resolution before merging.
   - Require signed commits.
   - Include administrators.
+
+> Activity on open source projects should be reported on the [OKP4 discord](https://discord.gg/okp4).
+
+To check:
+- The payload URL must point to the discord web hooks: <https://discord.com/api/webhooks/***/***/github> 
+- The content type should be `application/json`
+- Secret: empty
+- Enable SSL verification
+- Configure individual events: Forks, Issues, Issue comments, Pull requests, Pull request review comments, Releases, Stars, Wiki.
