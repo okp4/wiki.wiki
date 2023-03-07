@@ -87,7 +87,7 @@ where:
 
 - `scope`: (optional) noun describing a section of the codebase surrounded by parenthesis (e.g. `fix(parser):`)
 - `!`: (optional) when present, indicate a breaking change
-- `description`: (optional) a short summary of the code changes, (e.g. `fix: array parsing issue when multiple spaces were contained in string`)
+- `description`: a short summary of the code changes, starting with a *verb* (e.g. `fix: consider array parsing when multiple spaces were contained in string`)
 - `body`: (optional) paragraph to share additional contextual information about the code changes, when difficult to understand without details
 
 **Rules**:
